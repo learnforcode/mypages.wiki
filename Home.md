@@ -1,1 +1,1 @@
-Welcome to the mypages wiki!
+Welcome to the go-abey wiki!
